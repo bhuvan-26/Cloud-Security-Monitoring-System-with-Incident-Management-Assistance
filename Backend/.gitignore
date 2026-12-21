@@ -31,3 +31,25 @@ build/
 
 ### VS Code ###
 .vscode/
+
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Python generated files
+__pycache__/
+*.pyc
+
+# Java generated files
+target/
+
+# Node generated files
+node_modules/
+
+# IDE files
+.idea/
+.classpath
+.project
+.settings/
