@@ -1,3 +1,4 @@
+
 # ☁ CloudMonitor: Cloud Security Monitoring System with Incident Management Assistance
 
 CloudMonitor is a security operations platform. It watches real computers, turns suspicious activity into alerts, opens incidents automatically, scores the risk of every asset and guides analysts through the response, all from one dashboard.
@@ -377,3 +378,4 @@ A Postman workspace is included in `postman/`.
 ## License
 
 Released under the [MIT License](LICENSE).
+
